@@ -13,12 +13,12 @@ export function Avis() {
   return (
     <section className="bg-taupe-clair py-24 md:py-32">
       <div className="wrap">
-        <div className="max-w-2xl">
+        <div className="mx-auto max-w-2xl text-center">
           <Reveal>
             <p className="eyebrow text-pinceau">321 avis Planity</p>
           </Reveal>
           <Reveal delay={60}>
-            <h2 className="mt-6 font-display font-extrabold uppercase leading-[0.9] text-encre" style={{ fontSize: 'clamp(2.6rem,5vw,4.2rem)' }}>
+            <h2 className="mt-6 font-display font-extrabold uppercase leading-[0.95] text-encre" style={{ fontSize: 'clamp(2rem,3.6vw,3rem)' }}>
               Ils nous
               <br />
               <span className="text-pinceau">font confiance.</span>

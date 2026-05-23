@@ -17,7 +17,7 @@ export function Hero() {
         {/* Texte */}
         <div>
           <p className="eyebrow animate-fade-up text-pinceau">Châtelet · Paris 1er · Lun-Sam jusqu&apos;à 20h30</p>
-          <h1 className="mt-5 font-display font-extrabold uppercase leading-[0.86] text-encre" style={{ fontSize: 'clamp(3.4rem,9vw,7.5rem)' }}>
+          <h1 className="mt-5 font-display font-extrabold uppercase leading-[0.9] text-encre" style={{ fontSize: 'clamp(2.6rem,6vw,4.8rem)' }}>
             <span className="block">
               <span className="inline-block animate-brush-in [animation-delay:0.2s]">The&nbsp;Mane</span>
             </span>

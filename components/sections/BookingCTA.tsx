@@ -13,7 +13,7 @@ export function BookingCTA() {
           <p className="eyebrow text-pinceau">Prête ?</p>
         </Reveal>
         <Reveal delay={70}>
-          <h2 className="mx-auto mt-6 max-w-5xl font-display font-extrabold uppercase leading-[0.88] text-studio" style={{ fontSize: 'clamp(3rem,10vw,8rem)' }}>
+          <h2 className="mx-auto mt-6 max-w-5xl font-display font-extrabold uppercase leading-[0.92] text-studio" style={{ fontSize: 'clamp(2.4rem,6vw,4.6rem)' }}>
             Ton prochain
             <br />
             balayage

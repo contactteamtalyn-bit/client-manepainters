@@ -19,12 +19,12 @@ export function Services() {
   return (
     <section id="services" className="bg-encre py-24 text-studio md:py-32">
       <div className="wrap">
-        <div className="max-w-2xl">
+        <div className="mx-auto max-w-2xl text-center">
           <Reveal>
             <p className="eyebrow text-pinceau">— Ce qu&apos;on fait</p>
           </Reveal>
           <Reveal delay={60}>
-            <h2 className="mt-6 font-display font-extrabold uppercase leading-[0.9]" style={{ fontSize: 'clamp(2.6rem,5vw,4.2rem)' }}>
+            <h2 className="mt-6 font-display font-extrabold uppercase leading-[0.95]" style={{ fontSize: 'clamp(2rem,3.6vw,3rem)' }}>
               Toute la
               <br />
               <span className="text-pinceau">palette.</span>

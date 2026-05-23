@@ -11,7 +11,7 @@ export function Localisation() {
             <p className="eyebrow text-pinceau">— Viens nous voir</p>
           </Reveal>
           <Reveal delay={60}>
-            <h2 className="mt-5 font-display font-extrabold uppercase leading-[0.9] text-encre" style={{ fontSize: 'clamp(2.6rem,5vw,4.2rem)' }}>
+            <h2 className="mt-5 font-display font-extrabold uppercase leading-[0.95] text-encre" style={{ fontSize: 'clamp(2rem,3.6vw,3rem)' }}>
               3, Bd de
               <br />
               <span className="text-pinceau">Sébastopol.</span>

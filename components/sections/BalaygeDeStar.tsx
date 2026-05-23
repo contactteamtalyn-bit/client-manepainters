@@ -31,7 +31,7 @@ export function BalaygeDeStar() {
             <p className="eyebrow text-pinceau">— Notre signature</p>
           </Reveal>
           <Reveal delay={60}>
-            <h2 className="mt-6 font-display font-extrabold uppercase leading-[0.85] text-encre" style={{ fontSize: 'clamp(3.4rem,12vw,9rem)' }}>
+            <h2 className="mt-6 font-display font-extrabold uppercase leading-[0.9] text-encre" style={{ fontSize: 'clamp(2.6rem,6.5vw,5rem)' }}>
               <span className="paint-stroke inline-block">Balayage</span>
               <br />
               <span className="paint-stroke inline-block text-pinceau">de Star.</span>
@@ -49,7 +49,7 @@ export function BalaygeDeStar() {
       <div className="relative z-10 my-20 bg-encre py-20 text-center md:my-24">
         <div className="wrap">
           <Reveal>
-            <p className="mx-auto max-w-3xl font-serif italic text-studio" style={{ fontSize: 'clamp(2rem,4vw,3.5rem)', lineHeight: 1.25 }}>
+            <p className="mx-auto max-w-3xl font-serif italic text-studio" style={{ fontSize: 'clamp(1.6rem,3vw,2.7rem)', lineHeight: 1.3 }}>
               «&nbsp;Mais où avez-vous trouvé
               <br />
               <em className="text-pinceau">tout ce soleil&nbsp;?&nbsp;»</em>

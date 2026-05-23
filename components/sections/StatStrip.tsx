@@ -15,9 +15,9 @@ export function StatStrip() {
         {stats.map((s, i) => (
           <Reveal key={i} delay={i * 80} className="bg-encre px-6 py-14 text-center">
             {s.to != null ? (
-              <CountUp to={s.to} className="block font-display text-[clamp(2.6rem,6vw,5rem)] font-extrabold leading-none text-studio" />
+              <CountUp to={s.to} className="block font-display text-[clamp(2rem,4.5vw,3.4rem)] font-extrabold leading-none text-studio" />
             ) : (
-              <span className="block font-display text-[clamp(2.6rem,6vw,5rem)] font-extrabold leading-none text-studio">{s.value}</span>
+              <span className="block font-display text-[clamp(2rem,4.5vw,3.4rem)] font-extrabold leading-none text-studio">{s.value}</span>
             )}
             <span className="mt-4 block font-display text-[11px] font-medium uppercase tracking-[0.16em] text-pinceau">{s.label}</span>
           </Reveal>

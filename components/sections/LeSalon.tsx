@@ -10,7 +10,7 @@ export function LeSalon() {
             <p className="eyebrow text-pinceau">— Le salon</p>
           </Reveal>
           <Reveal delay={60}>
-            <h2 className="mt-6 font-display font-extrabold uppercase leading-[0.9] text-encre" style={{ fontSize: 'clamp(2.6rem,5vw,4.2rem)' }}>
+            <h2 className="mt-6 font-display font-extrabold uppercase leading-[0.95] text-encre" style={{ fontSize: 'clamp(2rem,3.6vw,3rem)' }}>
               Châtelet.
               <br />
               <span className="text-pinceau">Paris 1er.</span>
@@ -31,16 +31,8 @@ export function LeSalon() {
         </div>
 
         <Reveal delay={100}>
-          <div className="grid grid-cols-2 gap-3">
-            <div className="relative col-span-2 aspect-[16/9] overflow-hidden bg-taupe/20">
-              <SmartImage src="/images/salon/salon-01.jpg" alt="L'atelier The Mane Painters — vue générale" fill sizes="(max-width:768px) 100vw, 45vw" className="object-cover" />
-            </div>
-            <div className="relative aspect-square overflow-hidden bg-taupe/20">
-              <SmartImage src="/images/salon/salon-02.jpg" alt="Détail du salon — The Mane Painters" fill sizes="(max-width:768px) 50vw, 22vw" className="object-cover" />
-            </div>
-            <div className="relative aspect-square overflow-hidden bg-taupe/20">
-              <SmartImage src="/images/salon/salon-03.jpg" alt="Ambiance du salon — The Mane Painters" fill sizes="(max-width:768px) 50vw, 22vw" className="object-cover" />
-            </div>
+          <div className="relative aspect-[4/5] overflow-hidden border border-pinceau/20 bg-taupe/20">
+            <SmartImage src="/images/salon/salon-01.jpg" alt="L'atelier The Mane Painters — Châtelet" fill sizes="(max-width:768px) 100vw, 50vw" className="object-cover" />
           </div>
         </Reveal>
       </div>
